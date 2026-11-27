@@ -69,4 +69,4 @@ A fun experiment in creative coding, animation, and JavaScript.
 
 ---
 
-\<p align="center">   Made with 💗 and a little bit of JavaScript. \</p> use thisss final
+\<p align="center">   Made with 💗 and a little bit of JavaScript. \</p>
