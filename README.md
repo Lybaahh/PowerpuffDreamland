@@ -20,8 +20,3 @@ This is a static project; no React or build step is required.
 
 You can also open `index.html` directly in a modern browser, although a local server is recommended.
 
-## Notes
-
-- The original animation logic and visual styling have been kept intact.
-- The former duplicate/unused React, Vite, and modular animation files were removed so there is one clear source of truth.
-- The `prefers-reduced-motion` setting remains supported.
