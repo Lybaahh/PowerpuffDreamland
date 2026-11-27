@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Powerpuff Dreamland</title>
+    <meta
+      name="description"
+      content="Powerpuff Dreamland — A code-generated particle and vector animated world starring Blossom, Bubbles, and Buttercup."
+    />
+    <meta property="og:title" content="Powerpuff Dreamland" />
+    <meta
+      property="og:description"
+      content="Powerpuff Dreamland — A code-generated particle and vector animated world starring Blossom, Bubbles, and Buttercup."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="dreamland-shell" id="dreamland-shell">
+      <canvas
+        id="dreamland-canvas"
+        data-testid="dreamland-canvas"
+        aria-label="Generative coded animation of Bubbles, Blossom, and Buttercup blooming from luminous particles"
+      ></canvas>
+
+      <header class="scene-header">
+        <button
+          type="button"
+          class="replay-btn"
+          id="replay-btn"
+          aria-label="Replay generative coding animation"
+        >
+          Replay
+        </button>
+      </header>
+
+      <main class="character-hit-layer" aria-label="Powerpuff Girls Animated Trio">
+        <button
+          type="button"
+          class="character-hit"
+          id="btn-bubbles"
+          aria-label="Bubbles — click for a playful blink and sparkle burst"
+        ></button>
+        <button
+          type="button"
+          class="character-hit"
+          id="btn-blossom"
+          aria-label="Blossom — click for a graceful blink and sparkle burst"
+        ></button>
+        <button
+          type="button"
+          class="character-hit"
+          id="btn-buttercup"
+          aria-label="Buttercup — click for a confident blink and sparkle burst"
+        ></button>
+      </main>
+    </div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
